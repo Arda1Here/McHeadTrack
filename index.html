@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>3D Minecraft Skin Viewer</title>
+  <!-- Load MinecraftCHMC font (assuming it's hosted locally or via CDN) -->
+  <style>
+    @font-face {
+      font-family: 'MinecraftCHMC';
+      src: url('fonts/MinecraftCHMC.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    body {
+      background-color: #222222; /* Set dark background for the entire page */
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <canvas id="skin_container" width="600" height="720"></canvas>
+
+
+  <!-- Load Three.js and SkinView3D -->
+  <script src="https://unpkg.com/three@0.174.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/skinview3d@3.4.1/bundles/skinview3d.bundle.js"></script>
+  
+  <!-- Your JavaScript logic -->
+  <script src="script.js"></script>
+</body>
+</html>
